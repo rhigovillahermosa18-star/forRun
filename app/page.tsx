@@ -76,7 +76,7 @@ export default function Home() {
               {
                 name: "Yakult Ice Black",
                 price: "₱ 499.00",
-                img: "/yakult.png",
+                img: "/product3.png",
               },
             ].map((product, index) => (
               <div
